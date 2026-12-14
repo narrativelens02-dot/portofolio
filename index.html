@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ghuamisho — Desainer Grafis, UI/UX Designer &amp; Web Developer</title>
+  <meta name="description" content="Portofolio digital pribadi Ghuamisho — Desainer Grafis, UI/UX Designer, dan Web Developer. Desain bersih, gelap, bold, dan presisi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Grid Backdrop -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Ghuamisho Home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span class="brand-name">GHUAMISHO<span class="gold-dot">.</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a href="#karya" class="nav-link">Karya</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#layanan" class="nav-link">Layanan</a>
+        <a href="#kontak" class="nav-link nav-link--cta">Hubungi Saya</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navMobile"
+        aria-label="Buka menu navigasi"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="navMobile" hidden>
+      <div class="container nav-mobile-inner">
+        <a href="#karya" class="mobile-link">01. Karya</a>
+        <a href="#tentang" class="mobile-link">02. Tentang &amp; Keahlian</a>
+        <a href="#layanan" class="mobile-link">03. Layanan</a>
+        <a href="#kontak" class="mobile-link mobile-link--cta">04. Hubungi Saya</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Terbuka untuk kolaborasi &amp; proyek baru</span>
+          </div>
+
+          <h1 class="hero-title">
+            Merancang <span class="text-gold">Identitas Visual</span> &amp; Produk Digital yang <span class="text-outline">Tegas.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Halo, saya <strong>Ghuamisho</strong> — Desainer Grafis, UI/UX Designer, dan Web Developer.
+            Saya menggabungkan estetika minimalis yang berani dengan rekayasa antarmuka presisi untuk membantu brand dan produk tampil menonjol.
+          </p>
+
+          <ul class="hero-skills" aria-label="Keahlian utama">
+            <li class="skill-pill">Desain Grafis &amp; Branding</li>
+            <li class="skill-pill">UI/UX Design</li>
+            <li class="skill-pill">Web Development</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#karya" class="btn btn-primary">
+              <span>Lihat Karya</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#kontak" class="btn btn-secondary">
+              <span>Hubungi Saya</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Foto profil Ghuamisho">
+          <div class="panel-card">
+            <div class="panel-header">
+              <span class="mono-label">PROFIL // GHUAMISHO</span>
+              <span class="gold-tag">CREATIVE &amp; DEV</span>
+            </div>
+
+            <div class="panel-photo-wrap">
+              <img
+                src="assets/profile.jpg"
+                alt="Foto profil Ghuamisho"
+                class="profile-photo"
+              />
+            </div>
+
+            <div class="panel-caption">
+              <div>
+                <p class="caption-name">Ghuamisho</p>
+                <p class="caption-role">Graphic Designer &bull; UI/UX &bull; Web Dev</p>
+              </div>
+              <span class="caption-status">Online</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. GALERI PORTOFOLIO -->
+    <section class="section" id="karya">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">01 // GALERI PORTOFOLIO</span>
+            <h2 class="section-title">Karya Terpilih</h2>
+          </div>
+          <p class="section-desc">
+            Ruang kurasi fleksibel untuk menampilkan karya desain grafis, UI/UX, dan pengembangan web Anda.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="gallery-toolbar">
+          <div class="filter-bar" role="tablist" aria-label="Filter kategori portofolio">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              Semua <span class="filter-count" data-count="all">0</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="desain-grafis" role="tab" aria-selected="false">
+              Desain Grafis <span class="filter-count" data-count="desain-grafis">0</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="ui-ux" role="tab" aria-selected="false">
+              UI/UX Design <span class="filter-count" data-count="ui-ux">0</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="web-dev" role="tab" aria-selected="false">
+              Web Development <span class="filter-count" data-count="web-dev">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Empty State -->
+        <div class="portfolio-empty" id="portfolioEmpty" hidden>
+          <h3 class="empty-title">Belum Ada Proyek di Kategori Ini</h3>
+          <p class="empty-desc">
+            Tambahkan proyek baru di <code>projects-data.js</code>, lalu jalankan <code>deploy.ps1</code> di terminal.
+          </p>
+        </div>
+
+        <!-- Dynamic Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. TENTANG SAYA & KEAHLIAN -->
+    <section class="section section-alt" id="tentang">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">02 // TENTANG SAYA &amp; KEAHLIAN</span>
+            <h2 class="section-title">Disiplin Visual &amp; Eksekusi Kode</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story">
+            <p class="about-lead">
+              Saya menjembatani celah antara konsep desain yang kuat dan implementasi web yang rapi, cepat, dan mudah digunakan.
+            </p>
+            <p class="about-text">
+              Berfokus pada desain grafis, perancangan antarmuka UI/UX, serta pengembangan web modern, pendekatan kerja saya mengutamakan kejelasan struktur, hierarki visual yang tegas, dan pengalaman pengguna yang nyaman di berbagai perangkat.
+            </p>
+          </div>
+
+          <div class="about-tools">
+            <div class="tools-box">
+              <h3 class="tools-heading">Tools &amp; Teknologi yang Dikuasai</h3>
+
+              <div class="tool-group">
+                <span class="tool-group-label">A // Desain Grafis &amp; Visual</span>
+                <div class="tool-tags">
+                  <span class="tool-tag">Canva</span>
+                  <span class="tool-tag">Figma</span>
+                  <span class="tool-tag">Corel Draw</span>
+                  <span class="tool-tag">Photoshop</span>
+                </div>
+              </div>
+
+              <div class="tool-group">
+                <span class="tool-group-label">B // UI/UX &amp; Prototyping</span>
+                <div class="tool-tags">
+                  <span class="tool-tag">Figma</span>
+                  <span class="tool-tag">Codedex</span>
+                </div>
+              </div>
+
+              <div class="tool-group">
+                <span class="tool-group-label">C // Web Development</span>
+                <div class="tool-tags">
+                  <span class="tool-tag">VS Code</span>
+                  <span class="tool-tag">Claude</span>
+                  <span class="tool-tag">Open Code</span>
+                  <span class="tool-tag">Git</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LAYANAN & KONTAK -->
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">03 // LAYANAN</span>
+            <h2 class="section-title">Bagaimana Saya Dapat Membantu</h2>
+          </div>
+          <p class="section-desc">
+            Layanan fleksibel untuk kebutuhan branding, desain produk digital, maupun pengembangan website dari nol hingga rilis.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-icon" aria-hidden="true">◆</span>
+            </div>
+            <h3 class="service-title">Desain Grafis &amp; Identitas Merek</h3>
+            <p class="service-desc">
+              Pembuatan logo, panduan identitas visual (brand guidelines), desain kemasan, serta materi promosi cetak maupun digital yang konsisten.
+            </p>
+            <ul class="service-list">
+              <li>Logo &amp; Sistem Tipografi</li>
+              <li>Brand Guidelines Lengkap</li>
+              <li>Materi Editorial &amp; Kemasan</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-icon" aria-hidden="true">◈</span>
+            </div>
+            <h3 class="service-title">UI/UX Design &amp; Prototyping</h3>
+            <p class="service-desc">
+              Perancangan pengalaman pengguna berbasis riset, wireframe, prototipe interaktif, hingga design system siap pakai untuk tim pengembang.
+            </p>
+            <ul class="service-list">
+              <li>User Flow &amp; Wireframing</li>
+              <li>High-Fidelity UI di Figma</li>
+              <li>Komponen Design System</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-icon" aria-hidden="true">▣</span>
+            </div>
+            <h3 class="service-title">Web Development Responsif</h3>
+            <p class="service-desc">
+              Pengembangan website perusahaan, landing page, hingga aplikasi web modern yang cepat, SEO-friendly, dan optimal di semua ukuran layar.
+            </p>
+            <ul class="service-list">
+              <li>Frontend Modern &amp; Animasi Halus</li>
+              <li>Optimasi Performa &amp; SEO</li>
+              <li>Integrasi CMS &amp; Deployment</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK SECTION -->
+    <section class="section section-contact" id="kontak">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">04 // KONTAK</span>
+          <h2 class="section-title">Mari Mulai Proyek Bersama</h2>
+          <p class="contact-desc">
+            Punya ide, kebutuhan desain, atau proyek pengembangan web? Kirimkan pesan singkat atau terhubung langsung melalui kanal di bawah ini.
+          </p>
+
+          <div class="contact-direct">
+            <div class="contact-row">
+              <span class="mono-label">EMAIL</span>
+              <a href="mailto:choisangjae960@gmail.com" class="contact-value">choisangjae960@gmail.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="mono-label">INSTAGRAM</span>
+              <a href="https://www.instagram.com/choisangjae_/" target="_blank" rel="noopener noreferrer" class="contact-value">@choisangjae_</a>
+            </div>
+          </div>
+
+          <div class="social-links" aria-label="Tautan media sosial">
+            <a href="mailto:choisangjae960@gmail.com" class="social-btn">Email</a>
+            <a href="https://www.instagram.com/choisangjae_/" target="_blank" rel="noopener noreferrer" class="social-btn">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="senderName" class="form-label">Nama Lengkap</label>
+            <input type="text" id="senderName" name="name" autocomplete="name" class="form-input" placeholder="Masukkan nama Anda" required />
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail" class="form-label">Alamat Email</label>
+            <input type="email" id="senderEmail" name="email" autocomplete="email" class="form-input" placeholder="nama@perusahaan.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="serviceType" class="form-label">Kebutuhan Layanan</label>
+            <select id="serviceType" name="service" class="form-input">
+              <option value="Desain Grafis & Branding">Desain Grafis &amp; Branding</option>
+              <option value="UI/UX Design">UI/UX Design</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Kolaborasi Penuh">Kolaborasi Penuh (Desain + Kode)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage" class="form-label">Pesan Singkat</label>
+            <textarea id="senderMessage" name="message" rows="4" class="form-input" placeholder="Ceritakan singkat proyek atau target waktu Anda..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Kirim Pesan</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="m22 2-7 20-4-9-9-4Z"></path>
+              <path d="M22 2 11 13"></path>
+            </svg>
+          </button>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 <strong>Ghuamisho</strong>. Dirancang &amp; dibangun dengan presisi.</p>
+      <a href="#top" class="back-top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span class="gold-tag" id="modalCategory">KATEGORI</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Tutup detail proyek">&times;</button>
+      </div>
+      <div class="modal-preview" id="modalPreview" hidden>
+        <img src="" alt="" id="modalPreviewImg" />
+      </div>
+      <h3 class="modal-title" id="modalTitle">Judul Proyek</h3>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-meta-grid">
+        <div class="modal-meta-box">
+          <span class="mono-label">PERAN</span>
+          <p id="modalRole"></p>
+        </div>
+        <div class="modal-meta-box">
+          <span class="mono-label">HASIL</span>
+          <p id="modalResult"></p>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modalExternalLink">Lihat Media / Tautan</a>
+        <a href="#kontak" class="btn btn-secondary" id="modalInquire">Diskusikan Proyek Serupa</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="projects-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
